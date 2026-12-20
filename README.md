@@ -1,6 +1,6 @@
 # csv-cleaner-ai
 
-A small, zero-dependency Python CLI tool that cleans messy CSV files offline and can optionally explain the dataset and cleaning report using the xAI Grok API.
+I kept getting CSV exports with mixed date formats, stray spaces and duplicate rows, so I wrote this. One Python file, no dependencies. It cleans the file offline and prints what it changed. If you set your own xAI Grok API key, it can also explain the dataset in plain English.
 
 
 ## What It Does
@@ -25,7 +25,7 @@ Spreadsheet exports and vendor CSVs routinely mix date formats, stray whitespace
 No package installation or third-party dependencies are required. Clone the repository (or copy `csv_cleaner_ai.py`) and run it with Python 3.10+:
 
 ```bash
-git clone <your-repo-url> csv-cleaner-ai
+git clone https://github.com/Chenwinny/csv-cleaner-ai.git
 cd csv-cleaner-ai
 python3 --version
 ```
