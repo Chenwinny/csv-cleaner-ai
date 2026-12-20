@@ -2,6 +2,10 @@
 
 I kept getting CSV exports with mixed date formats, stray spaces and duplicate rows, so I wrote this. One Python file, no dependencies. It cleans the file offline and prints what it changed. If you set your own xAI Grok API key, it can also explain the dataset in plain English.
 
+![demo](assets/demo.png)
+
+Prefer clicking? The same cleaner runs in your browser: https://mindstudio.top/csv-cleaner/
+
 
 ## What It Does
 
